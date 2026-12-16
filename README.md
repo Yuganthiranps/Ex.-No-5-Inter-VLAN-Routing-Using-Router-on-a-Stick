@@ -1,5 +1,4 @@
 # Ex. No: 5 Inter-VLAN Routing Using Router-on-a-Stick
-# Date:
 ________________________________________
 # Objective
 To configure Inter-VLAN routing using a single router interface with subinterfaces (Router-on-a-Stick) so that hosts in different VLANs can communicate with each other.
@@ -17,7 +16,9 @@ ________________________________________
 •	PC2 and PC3 belong to VLAN 20 (192.168.20.0/24)<br>
 •	Switch connected to Router via a trunk port (FastEthernet0/1 on switch → GigabitEthernet0/0 on router)<br>
 •	Router subinterfaces handle VLAN routing<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+
+<img width="1920" height="1080" alt="722501827-6d92aeb7-68fb-4e93-b361-aa3160091797" src="https://github.com/user-attachments/assets/b49701f0-ca13-44a7-a8cb-b346131463dd" />
+
 ________________________________________
 # IP Addressing Table
 Device	VLAN	IP Address	Subnet Mask	Port/Interface<br>
@@ -87,11 +88,25 @@ Router(config-if)# no shutdown<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on the switch<br>
+
+<img width="1600" height="900" alt="722501918-63298701-92e5-43e1-bed2-72c1a1d8456b" src="https://github.com/user-attachments/assets/06b93f8e-0888-4209-8db7-1bcd64037c7e" />
+
 •	Router subinterface configuration<br>
+
+<img width="1600" height="900" alt="722501959-c441a4bc-c4c4-447c-b761-aa03402bee15" src="https://github.com/user-attachments/assets/f4ec5fc6-bd5f-464a-8e04-aabe17e0daa7" />
+
 •	PC IP settings<br>
+
+<img width="1600" height="900" alt="722501989-8ed9fbae-25d4-4c99-85db-8e902c2d8384" src="https://github.com/user-attachments/assets/cb013063-18f4-4abd-814f-801b484f5077" />
+
 •	Successful ping between PCs in different VLANs after routing<br>
+
+<img width="1600" height="900" alt="722502035-ffad9ab8-ac5c-4f57-b358-34a33645dd9b" src="https://github.com/user-attachments/assets/af87d1b8-69d0-42ba-b91f-11840c2d4087" />
+
 •	Successful ping between PCs in the same VLAN<br>
+
+<img width="1600" height="900" alt="722502078-1e8e291e-89e3-4c34-bb68-c66b770039c5" src="https://github.com/user-attachments/assets/5b32de82-48a6-4202-a9ee-95c48b658ce9" />
+
 ________________________________________
 # Result
 Inter-VLAN routing was successfully configured using the Router-on-a-Stick method. PCs in different VLANs could communicate through the router.
-
